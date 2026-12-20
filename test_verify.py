@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Atomic Cubit India Private Limited
+# SPDX-License-Identifier: MIT
+# https://github.com/atomiccubit/pqc-evidence
 """Local regression tests. No network access required."""
 import contextlib
 import importlib.util
@@ -32,6 +35,12 @@ class TestSnapshot(unittest.TestCase):
         b = path.read_bytes()
         self.assertIn(old, b)
         path.write_bytes(b.replace(old, new, 1))
+
+    def test_csv_publisher(self):
+        for name in ("cases.csv", "sources.csv", "tls.csv"):
+            with self.subTest(name=name):
+                self.assertEqual({row["publisher"] for row in v.read(name)},
+                                 {"Atomic Cubit India Private Limited"})
 
     def test_clean_snapshot(self):
         v.strict_tree()

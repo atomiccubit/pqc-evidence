@@ -63,6 +63,32 @@ Of 6,070 ledger rows, 1,114 contain matching digests, 3 were not run and 4,953 w
 
 The recorded Rust build used RustCrypto ml-kem 0.2.3 and sha3 0.10.9. The verifier compares recorded digests with public expected responses. Anyone can generate the same digests from those answers. The original executable and its execution history cannot be authenticated from these files. The separate TLS experiment used OpenSSL. This project makes no claim of [NIST validation](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program), production suitability or complete algorithm coverage.
 
+## Authentication and downloads
+
+The verifier has no login or token store. It reads local files by default.
+The authentication column in tls.csv identifies the signature profile used
+in each historical experiment. The verifier groups those rows without
+opening a TLS session or loading a certificate or private key.
+
+With --fetch, verify.py checks the 16 source paths against a pinned NIST
+revision before requesting public files over HTTPS. With --check-lab,
+it downloads a public report from a pinned revision. Neither request adds
+credentials. Both paths check SHA-256 before parsing. Use --vectors with a
+local copy and omit --check-lab to compare inputs offline.
+
+GitHub Actions grants read-only access to repository contents and disables
+credential persistence after checkout. The workflow passes no token to Python.
+
+## Citation and reuse
+
+Cite the [original evidence snapshot](CITATION.cff) as Atomic Cubit India
+Private Limited (2026), *Atomic Cubit PQC Evidence*, v0.1.0, Hyderabad, India.
+[Download the original release](https://github.com/atomiccubit/pqc-evidence/releases/tag/v0.1.0).
+
+The final CSV column, publisher, identifies the publisher of the compilation.
+Upstream sources retain their own attribution. Readers using positional
+columns should allow for this additional field.
+
 ## Reuse and reporting
 
 Original software is [MIT licensed](LICENSE). Original documentation and data are [CC BY 4.0](LICENSE-DATA). See [scope and attribution](NOTICE.md), [contribution instructions](CONTRIBUTING.md) and [private reporting guidance](SECURITY.md). The included manifest detects accidental changes. Verify the distribution against a trusted external checksum or signed tag before relying on its origin.

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the original evidence snapshot and identify any changes."
+type: software
+title: "Atomic Cubit PQC Evidence — Post-Quantum Cryptography Verification and TLS Handshake Measurements"
+authors:
+  - name: "Atomic Cubit India Private Limited"
+    city: Hyderabad
+    country: IN
+version: "0.1.0"
+date-released: 2026-12-19
+repository-code: "https://github.com/atomiccubit/pqc-evidence"
+url: "https://github.com/atomiccubit/pqc-evidence/releases/tag/v0.1.0"
