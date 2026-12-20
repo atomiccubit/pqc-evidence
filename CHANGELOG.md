@@ -1,5 +1,11 @@
 # Release notes
 
+## Unreleased
+
+- Add citation metadata for the original snapshot and credit the publisher in scripts and reports.
+- Append a publisher column to all three CSVs while preserving the original fields and row order.
+- Document authentication profiles, downloads and workflow permissions.
+
 ## 0.1.0 | 19 December 2026
 
 - Compare 240 paired TLS changes with four external measurements from a pinned public report.

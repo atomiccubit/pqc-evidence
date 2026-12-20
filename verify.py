@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Atomic Cubit India Private Limited
+# SPDX-License-Identifier: MIT
+# https://github.com/atomiccubit/pqc-evidence
 """Audit recorded results. Only --fetch and --check-lab make network requests."""
 import argparse
 import csv
@@ -37,6 +40,7 @@ FILES = {
     ".github/workflows/verify.yml",
     ".gitignore",
     "CHANGELOG.md",
+    "CITATION.cff",
     "CONTRIBUTING.md",
     "GLOBAL_COMPARISON.md",
     "LICENSE",
@@ -288,6 +292,8 @@ if __name__ == "__main__":
     if args.strict:
         strict_tree()
     audit_files()
+    print("Atomic Cubit India Private Limited | PQC Evidence | 2026-12-19 snapshot")
+    print("https://github.com/atomiccubit/pqc-evidence")
     sources()
     rows = evidence()
     tls()
