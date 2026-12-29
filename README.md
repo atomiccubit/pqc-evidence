@@ -81,11 +81,13 @@ credential persistence after checkout. The workflow passes no token to Python.
 
 ## Citation and reuse
 
-Cite the [original evidence snapshot](CITATION.cff) as Atomic Cubit India
+For the verifier, cite [PQC Evidence v0.1.1](https://github.com/atomiccubit/pqc-evidence/releases/tag/v0.1.1) using [CITATION.cff](CITATION.cff).
+
+Cite the original evidence snapshot as Atomic Cubit India
 Private Limited (2026), *Atomic Cubit PQC Evidence*, v0.1.0, Hyderabad, India.
 [Download the original release](https://github.com/atomiccubit/pqc-evidence/releases/tag/v0.1.0).
 
-The final CSV column, publisher, identifies the publisher of the compilation.
+In v0.1.1 the final CSV column, `publisher`, identifies the publisher of the compilation.
 Upstream sources retain their own attribution. Readers using positional
 columns should allow for this additional field.
 

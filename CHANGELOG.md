@@ -1,8 +1,9 @@
 # Release notes
 
-## Unreleased
+## 0.1.1 | 29 December 2026
 
-- Add citation metadata for the original snapshot and credit the publisher in scripts and reports.
+- Add software citation metadata and preserve the original snapshot citation.
+- Credit the publisher in scripts and reports.
 - Append a publisher column to all three CSVs while preserving the original fields and row order.
 - Document authentication profiles, downloads and workflow permissions.
 
